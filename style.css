@@ -1,0 +1,118 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Warna dan layout utama */
+body {
+  background-color: #f1f1f1;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background-color: #1E3A8A;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3B82F6;
+  padding: 15px 50px;
+  color: white;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.3em;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #FFD700;
+}
+
+/* SECTION LAYOUT */
+section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  padding: 40px 80px;
+  background-color: white;
+  min-height: 60vh;
+}
+
+/* ARTICLE */
+article {
+  background-color: #EFF6FF;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+article h2 {
+  color: #1E3A8A;
+  margin-bottom: 15px;
+}
+
+article table {
+  width: 100%;
+  margin-bottom: 15px;
+  border-spacing: 5px;
+}
+
+article td {
+  padding: 4px 0;
+}
+
+.deskripsi {
+  margin-top: 10px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* ASIDE */
+aside {
+  background-color: #DBEAFE;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+aside h2 {
+  color: #1D4ED8;
+  margin-bottom: 10px;
+}
+
+aside p {
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  background-color: #1E3A8A;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
